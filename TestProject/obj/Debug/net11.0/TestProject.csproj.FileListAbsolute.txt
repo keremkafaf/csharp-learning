@@ -1,0 +1,17 @@
+C:\Users\Kerem Kafaf\c-sharp\TestProject\bin\Debug\net11.0\TestProject.exe
+C:\Users\Kerem Kafaf\c-sharp\TestProject\bin\Debug\net11.0\TestProject.deps.json
+C:\Users\Kerem Kafaf\c-sharp\TestProject\bin\Debug\net11.0\TestProject.runtimeconfig.json
+C:\Users\Kerem Kafaf\c-sharp\TestProject\bin\Debug\net11.0\TestProject.runtimeconfig.dev.json
+C:\Users\Kerem Kafaf\c-sharp\TestProject\bin\Debug\net11.0\TestProject.dll
+C:\Users\Kerem Kafaf\c-sharp\TestProject\bin\Debug\net11.0\TestProject.pdb
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.AssemblyInfoInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.AssemblyInfo.cs
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.csproj.CoreCompileInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.sourcelink.json
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.dll
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\refint\TestProject.dll
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.pdb
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProject.genruntimeconfig.cache
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\ref\TestProject.dll
+C:\Users\Kerem Kafaf\c-sharp\TestProject\obj\Debug\net11.0\TestProj.121896E9.Up2Date
