@@ -43,4 +43,4 @@ Random dice = new Random(); // assigning random function as dice variable
  int rollTotal = roll1 + roll2 + roll3;
 
 // displaying the results
-Console.WriteLine($"Dice roll: {roll1} + {roll2} + {roll3} = {total}");
+Console.WriteLine($"Dice roll: {roll1} + {roll2} + {roll3} = {rollTotal}");
