@@ -20,3 +20,20 @@ do
   attempts++;
   Console.WriteLine($"Attempt number {attempts}");
 } while (attempts < 3);
+
+
+// Break - Continue
+
+//* break
+for (int count = 0; count < 10; count++)
+{
+  if (count == 5)
+  {
+    break; // breaks the loop if it is 5
+  }
+  // otherwise log the count
+  Console.WriteLine(count);
+}
+
+// executed after the loop breaks
+Console.WriteLine("Loop ended.");
