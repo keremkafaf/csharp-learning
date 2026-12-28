@@ -37,3 +37,15 @@ for (int count = 0; count < 10; count++)
 
 // executed after the loop breaks
 Console.WriteLine("Loop ended.");
+
+//* continue
+for (int j = 0; j < 6; j++)
+{
+  if (j == 3)
+  {
+    continue; // do nothing and restart the loop with the next number
+  }
+
+  // otherwise log j
+  Console.WriteLine(j);
+}
