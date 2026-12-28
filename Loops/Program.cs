@@ -49,3 +49,21 @@ for (int j = 0; j < 6; j++)
   // otherwise log j
   Console.WriteLine(j);
 }
+
+
+// managing while loops with break
+
+while (true)
+{
+  Console.Write("Type 'exit' to stop the loop: ");
+    string userInput = Console.ReadLine();
+
+    if (userInput.ToLower() == "exit")
+    {
+        break;
+    }
+
+    Console.WriteLine($"You entered: {userInput}");
+}
+
+Console.WriteLine("Goodbye, You've exited successfully!");
