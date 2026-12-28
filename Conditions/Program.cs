@@ -1,7 +1,8 @@
-﻿// if statement
-int total = 17;
+﻿/*
+ if statement
+int tt = 17;
 
-if (total >= 15)
+if (tt >= 15)
 {
   Console.WriteLine("You win!");
 }
@@ -29,18 +30,4 @@ else // if hasTicket is false
 {
   Console.WriteLine("You don't have a ticket.");
 }
-
-
-//* exercise: dice game
-
-Random dice = new Random(); // assigning random function as dice variable
-
-// roll from 1 up to 7
-// 7 is not included
- int roll1 = dice.Next(1, 7);
- int roll2 = dice.Next(1, 7);
- int roll3 = dice.Next(1, 7);
- int rollTotal = roll1 + roll2 + roll3;
-
-// displaying the results
-Console.WriteLine($"Dice roll: {roll1} + {roll2} + {roll3} = {rollTotal}");
+*/
