@@ -1,0 +1,16 @@
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\bin\Debug\net11.0\HelloWorld.exe
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\bin\Debug\net11.0\HelloWorld.deps.json
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\bin\Debug\net11.0\HelloWorld.runtimeconfig.json
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\bin\Debug\net11.0\HelloWorld.runtimeconfig.dev.json
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\bin\Debug\net11.0\HelloWorld.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\bin\Debug\net11.0\HelloWorld.pdb
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.AssemblyInfo.cs
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\refint\HelloWorld.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.pdb
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.genruntimeconfig.cache
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\ref\HelloWorld.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\obj\Debug\net11.0\HelloWorld.csproj.Up2Date

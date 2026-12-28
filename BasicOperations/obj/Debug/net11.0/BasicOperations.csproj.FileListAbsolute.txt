@@ -1,0 +1,16 @@
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\bin\Debug\net11.0\BasicOperations.exe
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\bin\Debug\net11.0\BasicOperations.deps.json
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\bin\Debug\net11.0\BasicOperations.runtimeconfig.json
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\bin\Debug\net11.0\BasicOperations.runtimeconfig.dev.json
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\bin\Debug\net11.0\BasicOperations.dll
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\bin\Debug\net11.0\BasicOperations.pdb
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.AssemblyInfoInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.AssemblyInfo.cs
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.csproj.CoreCompileInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.dll
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\refint\BasicOperations.dll
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.pdb
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOperations.genruntimeconfig.cache
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\ref\BasicOperations.dll
+C:\Users\Kerem Kafaf\c-sharp\BasicOperations\obj\Debug\net11.0\BasicOpe.6B31D8E2.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\bin\Debug\net11.0\LiteralsVariables.exe
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\bin\Debug\net11.0\LiteralsVariables.deps.json
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\bin\Debug\net11.0\LiteralsVariables.runtimeconfig.json
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\bin\Debug\net11.0\LiteralsVariables.runtimeconfig.dev.json
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\bin\Debug\net11.0\LiteralsVariables.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\bin\Debug\net11.0\LiteralsVariables.pdb
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.AssemblyInfoInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.AssemblyInfo.cs
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.csproj.CoreCompileInputs.cache
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\refint\LiteralsVariables.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.pdb
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\LiteralsVariables.genruntimeconfig.cache
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\ref\LiteralsVariables.dll
+C:\Users\Kerem Kafaf\c-sharp\HelloWorld\LiteralsVariables\obj\Debug\net11.0\Literals.E852C966.Up2Date
