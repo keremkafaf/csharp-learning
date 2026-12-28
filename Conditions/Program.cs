@@ -32,3 +32,15 @@ else // if hasTicket is false
 
 
 //* exercise: dice game
+
+Random dice = new Random(); // assigning random function as dice variable
+
+// roll from 1 up to 7
+// 7 is not included
+ int roll1 = dice.Next(1, 7);
+ int roll2 = dice.Next(1, 7);
+ int roll3 = dice.Next(1, 7);
+ int rollTotal = roll1 + roll2 + roll3;
+
+// displaying the results
+Console.WriteLine($"Dice roll: {roll1} + {roll2} + {roll3} = {total}");
