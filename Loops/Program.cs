@@ -12,3 +12,11 @@ while (health > 0)
   Console.WriteLine($"Player is alive. Health: {health}");
   health--;
 }
+
+// do-while loop
+int attempts = 0;
+do
+{
+  attempts++;
+  Console.WriteLine($"Attempt number {attempts}");
+} while (attempts < 3);
